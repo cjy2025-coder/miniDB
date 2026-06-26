@@ -1,0 +1,10 @@
+^D:\WORKS\C++\MINIDB\BUILD\CMAKEFILES\5043DE5FF51BCE1D31B4A131E321FF8A\GENERATE.STAMP.RULE
+setlocal
+D:\Tools\CMake\bin\cmake.exe -SD:/works/C++/miniDB -BD:/works/C++/miniDB/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/works/C++/miniDB/build/miniDB.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

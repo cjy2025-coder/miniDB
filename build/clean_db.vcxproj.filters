@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\works\C++\miniDB\build\CMakeFiles\5043de5ff51bce1d31b4a131e321ff8a\clean_db.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\works\C++\miniDB\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\works\C++\miniDB\build\CMakeFiles\clean_db" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D6612BB4-7E56-317A-9573-0B2D04B3A7ED}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

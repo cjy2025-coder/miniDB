@@ -1,0 +1,5 @@
+D:/works/C++/miniDB/build/CMakeFiles/minidb_example.dir
+D:/works/C++/miniDB/build/CMakeFiles/clean_db.dir
+D:/works/C++/miniDB/build/CMakeFiles/INSTALL.dir
+D:/works/C++/miniDB/build/CMakeFiles/ALL_BUILD.dir
+D:/works/C++/miniDB/build/CMakeFiles/ZERO_CHECK.dir
